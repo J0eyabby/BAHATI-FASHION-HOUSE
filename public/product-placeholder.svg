@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-label="Product image coming soon">
+  <rect width="900" height="1100" fill="#f2efe9"/>
+  <path d="M170 815h560" stroke="#d8d0c4" stroke-width="2"/>
+  <circle cx="450" cy="485" r="115" fill="none" stroke="#b28a52" stroke-width="3"/>
+  <text x="450" y="520" fill="#b28a52" font-family="Georgia,serif" font-size="110" text-anchor="middle">B</text>
+  <text x="450" y="875" fill="#777168" font-family="Arial,sans-serif" font-size="24" letter-spacing="5" text-anchor="middle">IMAGE COMING SOON</text>
+</svg>
